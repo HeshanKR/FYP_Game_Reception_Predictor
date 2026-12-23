@@ -43,3 +43,9 @@ notebooks/old_notebooks/
 # Large datasets
 notebooks/google-play-dataset-by-tapivedotcom.csv.zip
 notebooks/google-play-dataset-by-tapivedotcom.csv/
+
+# kilo
+.kilo/
+# Large data files in archived notebooks
+notebooks/old/*.csv
+notebooks/old/*.parquet

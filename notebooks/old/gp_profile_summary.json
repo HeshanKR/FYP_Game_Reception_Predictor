@@ -1,0 +1,93 @@
+{
+ "total_rows": 3451063,
+ "game_rows": 513848,
+ "missing_columns": [],
+ "n_game_genres": 17,
+ "top_genre_share": 0.168,
+ "label_filter_table": [
+  {
+   "min_ratings": 1,
+   "games": 121439,
+   "median_score": 4.09
+  },
+  {
+   "min_ratings": 10,
+   "games": 118216,
+   "median_score": 4.1
+  },
+  {
+   "min_ratings": 25,
+   "games": 110844,
+   "median_score": 4.1
+  },
+  {
+   "min_ratings": 50,
+   "games": 101478,
+   "median_score": 4.1
+  },
+  {
+   "min_ratings": 100,
+   "games": 90118,
+   "median_score": 4.12
+  },
+  {
+   "min_ratings": 500,
+   "games": 59459,
+   "median_score": 4.17
+  },
+  {
+   "min_ratings": 1000,
+   "games": 48044,
+   "median_score": 4.19
+  }
+ ],
+ "labelled_games": 101478,
+ "label_balance": [
+  [
+   "score>=3.5",
+   0.808
+  ],
+  [
+   "score>=4.0",
+   0.578
+  ],
+  [
+   "score>=4.2",
+   0.436
+  ],
+  [
+   "score>=4.4",
+   0.284
+  ],
+  [
+   "score>=4.5",
+   0.211
+  ],
+  [
+   "score>=median(4.10)",
+   0.5
+  ]
+ ],
+ "median_score": 4.1,
+ "summary_len_mean": 61.340714243481344,
+ "n_developers": 36820,
+ "share_devs_ge5": 0.53,
+ "quick_model": {
+  "grouped_structured": [
+   0.622,
+   0.668
+  ],
+  "grouped_structured+text": [
+   0.638,
+   0.692
+  ],
+  "temporal_structured": [
+   0.599,
+   0.64
+  ],
+  "temporal_structured+text": [
+   0.611,
+   0.661
+  ]
+ }
+}

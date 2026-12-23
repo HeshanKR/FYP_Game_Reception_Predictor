@@ -1,0 +1,24 @@
+column,role,reason
+App Name,context,app title; only used for duplicate and blank checks
+App Id,context,"package name, unique app id"
+Category,candidate,game sub-category chosen by the developer
+Rating,label_source,average star rating; 0 means no ratings
+Rating Count,label_source,number of ratings behind the label
+Installs,exclude_post,install bucket
+Minimum Installs,exclude_post,install lower bound
+Maximum Installs,exclude_post,install upper bound
+Free,candidate,free or paid flag
+Price,candidate,snapshot price; can change after launch
+Currency,candidate,currency of Price; needed to compare prices
+Size,candidate,build size stored as text; changes with each update
+Minimum Android,candidate,minimum OS version stored as text; changes with updates
+Developer Id,context,holds the developer name; grouping key for developer-grouped validation
+Developer Website,candidate,developer URL; likely used as a has_website flag
+Released,context,temporal split and snapshot-maturity checks; not a model input
+Last Updated,exclude_post,date of the latest update
+Content Rating,candidate,age classification required before publishing
+Privacy Policy,candidate,"policy URL; required by Google Play, so presence may carry little signal"
+Ad Supported,candidate,ads declaration; can change after launch
+In App Purchases,candidate,in-app purchases declaration; can change after launch
+Editors Choice,exclude_post,editorial badge awarded after release
+Scraped Time,exclude_other,scrape timestamp; used only to find the snapshot date

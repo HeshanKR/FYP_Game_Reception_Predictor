@@ -1,0 +1,99 @@
+{
+  "settings": {
+    "INCLUDE_SPORTS": false,
+    "MIN_RATINGS": 50,
+    "LABEL_CUT": 4.0,
+    "CAP_QUANTILE": 0.99
+  },
+  "waterfall": [
+    [
+      "rows in file",
+      2312944
+    ],
+    [
+      "game or Sports categories",
+      350486
+    ],
+    [
+      "game categories (INCLUDE_SPORTS=False)",
+      303003
+    ],
+    [
+      "labelled (>= 50 ratings, no contradiction)",
+      102215
+    ],
+    [
+      "clean dataset (final)",
+      102215
+    ]
+  ],
+  "cleaning_steps": [
+    {
+      "step": "drop paid games with non-USD price",
+      "rows_before": 102215,
+      "rows_after": 102215,
+      "cells_changed": 0,
+      "note": "price unknown without exchange rates"
+    },
+    {
+      "step": "impossible size / Android version set to missing",
+      "rows_before": 102215,
+      "rows_after": 102215,
+      "cells_changed": 0,
+      "note": "size <= 0 or > 4 GB; Android outside 1-15"
+    },
+    {
+      "step": "missing content rating -> 'Unknown'",
+      "rows_before": 102215,
+      "rows_after": 102215,
+      "cells_changed": 0,
+      "note": ""
+    },
+    {
+      "step": "missing size / Android version -> median (+ flag columns)",
+      "rows_before": 102215,
+      "rows_after": 102215,
+      "cells_changed": 9357,
+      "note": "{\"x_size_mb\": {\"median_used\": 33.0, \"cells_filled\": 6895, \"pct_filled\": 6.75}, \"x_min_android\": {\"median_used\": 4.1, \"cells_filled\": 2462, \"pct_filled\": 2.41}}"
+    },
+    {
+      "step": "outliers capped at the 99th percentile",
+      "rows_before": 102215,
+      "rows_after": 102215,
+      "cells_changed": 1021,
+      "note": "{\"x_price\": {\"cap\": 17.94, \"cells_capped\": 39}, \"x_size_mb\": {\"cap\": 145.0, \"cells_capped\": 982}}"
+    },
+    {
+      "step": "drop empty or constant input columns",
+      "rows_before": 102215,
+      "rows_after": 102215,
+      "cells_changed": 0,
+      "note": "none dropped"
+    }
+  ],
+  "fill_medians": {
+    "x_size_mb": {
+      "median_used": 33.0,
+      "cells_filled": 6895,
+      "pct_filled": 6.75
+    },
+    "x_min_android": {
+      "median_used": 4.1,
+      "cells_filled": 2462,
+      "pct_filled": 2.41
+    }
+  },
+  "caps": {
+    "x_price": {
+      "cap": 17.94,
+      "cells_capped": 39
+    },
+    "x_size_mb": {
+      "cap": 145.0,
+      "cells_capped": 982
+    }
+  },
+  "dropped_columns": [],
+  "labelled_rows": 102215,
+  "pct_well_received": 59.8
+}

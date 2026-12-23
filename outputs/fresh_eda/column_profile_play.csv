@@ -1,0 +1,24 @@
+column,kind,dtype,non_null,missing_pct,effective_missing_pct,missing_band,n_unique,unique_ratio,constant,top_value,top_share_pct,sample_value,hint,num_min,num_p01,num_median,num_p99,num_max,zero_pct,minus1_pct,negative_pct,iqr_outlier_pct,skew
+App Name,categorical,str,328511,0.0006088039133915553,0.000913205870087333,4 nearly complete (<5%),308862,0.9401905573650726,False,Tic Tac Toe,0.11567379988432619,Gakondo,possibly pre-launch ('name'),,,,,,,,,,
+App Id,id/name-like,str,328513,0.0,0.0,5 complete,328513,1.0,False,com.ishakwe.gakondo,0.00030440195669577765,com.ishakwe.gakondo,identifier,,,,,,,,,,
+Category,categorical,str,328513,0.0,0.0,5 complete,16,4.8704313071324426e-05,False,Arcade,16.374390054579273,Adventure,possibly pre-launch ('categor'),,,,,,,,,,
+Rating,numeric,float64,321583,2.1095055599017387,2.1095055599017387,4 nearly complete (<5%),42,0.0001306039187394856,False,0.0,34.21418420749853,0.0,likely post-launch ('rating'),0.0,0.0,3.7,5.0,5.0,34.21418420749853,0.0,0.0,0.0,-0.4929867955316627
+Rating Count,numeric,float64,321583,2.1095055599017387,2.1095055599017387,4 nearly complete (<5%),22200,0.06903349990515668,False,0.0,34.21418420749853,0.0,likely post-launch ('rating'),0.0,0.0,13.0,106511.7799999995,89177097.0,34.21418420749853,0.0,0.0,18.747881573341875,198.95741942341655
+Installs,numeric-as-text,str,328432,0.024656558492357986,0.024656558492357986,4 nearly complete (<5%),20,6.0895406050567545e-05,False,100+,15.516758415745116,10+,likely post-launch ('install'),,,,,,,,,,
+Minimum Installs,numeric,float64,328432,0.024656558492357986,0.024656558492357986,4 nearly complete (<5%),20,6.0895406050567545e-05,False,100.0,15.516758415745116,10.0,likely post-launch ('install'),0.0,1.0,1000.0,10000000.0,1000000000.0,0.2996053977687923,0.0,0.0,20.072039265357823,88.56891531020894
+Maximum Installs,numeric,int64,328513,0.0,0.0,5 complete,95528,0.29078910119234247,False,3,0.6654226773369699,15,likely post-launch ('install'),0.0,2.0,1297.0,10616595.720000021,1704495994.0,0.30409755473908184,0.0,0.0,18.923452039949712,72.53291587662231
+Free,bool,bool,328513,0.0,0.0,5 complete,2,6.088039133915553e-06,False,True,97.38122996654623,True,possibly pre-launch ('free'),,,,,,,,,,
+Price,numeric,float64,328513,0.0,0.0,5 complete,262,0.0007975331265429374,False,0.0,97.40771293677875,0.0,possibly pre-launch ('price'),0.0,0.0,0.0,2.99,399.99,97.40771293677875,0.0,0.0,,116.36432383134643
+Currency,categorical,str,328426,0.026482970232532654,0.026482970232532654,4 nearly complete (<5%),10,3.0448259273017363e-05,False,USD,99.93362279478482,USD,unclear,,,,,,,,,,
+Size,numeric-as-text,str,328458,0.016742107618267773,0.016742107618267773,4 nearly complete (<5%),1321,0.004021823185917225,False,Varies with device,6.017512132449202,10M,possibly pre-launch ('size'),,,,,,,,,,
+Minimum Android,categorical,str,327250,0.38445967130676717,0.38445967130676717,4 nearly complete (<5%),48,0.0001466768525592055,False,4.1 and up,29.880213903743314,7.1 and up,possibly pre-launch ('android'),,,,,,,,,,
+Developer Id,categorical,str,328513,0.0,0.0,5 complete,134969,0.41084827693272413,False,Skalpelis,0.4057678082754716,Jean Confident Irénée NIYIZIBYOSE,identifier,,,,,,,,,,
+Developer Website,categorical,str,195733,40.418491810065355,40.418491810065355,3 partly empty (5-50%),94061,0.48055769849744295,False,http://www.games2jolly.com,0.470028048412889,https://beniyizibyose.tk/#/,possibly pre-launch ('developer'),,,,,,,,,,
+Released,date-like,str,318300,3.108857183733977,3.108857183733977,4 nearly complete (<5%),4038,0.012686145146088595,False,"Jun 12, 2020",0.10870248193528118,"Feb 26, 2020",possibly pre-launch ('release'),,,,,,,,,,
+Last Updated,date-like,str,328513,0.0,0.0,5 complete,3371,0.010261389960214664,False,"Jun 11, 2021",0.39146091631077007,"Feb 26, 2020",likely post-launch ('updated'),,,,,,,,,,
+Content Rating,categorical,str,328513,0.0,0.0,5 complete,6,1.826411740174666e-05,False,Everyone,80.68265182808595,Everyone,unclear,,,,,,,,,,
+Privacy Policy,categorical,str,245582,25.244358670737537,25.244358670737537,3 partly empty (5-50%),123520,0.502968458600386,False,https://unity3d.com/legal/privacy-policy,1.8946828350612015,https://beniyizibyose.tk/projects/,possibly pre-launch ('privacy'),,,,,,,,,,
+Ad Supported,bool,bool,328513,0.0,0.0,5 complete,2,6.088039133915553e-06,False,True,77.83436271928356,False,possibly pre-launch ('ad'),,,,,,,,,,
+In App Purchases,bool,bool,328513,0.0,0.0,5 complete,2,6.088039133915553e-06,False,False,75.23994484236545,False,possibly pre-launch ('purchase'),,,,,,,,,,
+Editors Choice,bool,bool,328513,0.0,0.0,5 complete,2,6.088039133915553e-06,False,False,99.85419146274272,False,likely post-launch ('editor'),,,,,,,,,,
+Scraped Time,date-like,str,328513,0.0,0.0,5 complete,66200,0.2015140953326048,False,2021-06-16 02:14:52,0.005479235220523997,2021-06-15 20:19:35,likely post-launch ('scraped'),,,,,,,,,,
