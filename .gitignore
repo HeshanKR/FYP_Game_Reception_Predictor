@@ -1,6 +1,7 @@
 # Dataset files — too large for GitHub
 data/raw/
 data/processed/
+data/private/
 
 # Saved model binaries
 models/*.pkl
@@ -22,8 +23,7 @@ __pycache__/
 Thumbs.db
 
 # Outputs — keep figures, ignore large files
-outputs/results/*.csv
-outputs/figures/
+outputs/
 
 # Implementation plan — ignore plan files
 docs/FYP_Implementation_Plan.md
